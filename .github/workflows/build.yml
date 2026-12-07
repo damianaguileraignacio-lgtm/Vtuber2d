@@ -1,4 +1,4 @@
-name: Crear APK
+: Crear APK
 on:
   push:
   workflow_dispatch:
